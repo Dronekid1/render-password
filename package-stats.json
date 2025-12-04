@@ -1,0 +1,19 @@
+{
+  "name": "portal-stats-tracker",
+  "version": "1.0.0",
+  "description": "Standalone usage tracking service for portal",
+  "main": "stats-tracking-service.js",
+  "scripts": {
+    "start": "node stats-tracking-service.js"
+  },
+  "keywords": ["tracking", "analytics", "portal", "stats"],
+  "author": "Rachel Couch",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
